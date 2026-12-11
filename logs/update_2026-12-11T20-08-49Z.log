@@ -1,0 +1,3 @@
+2026-12-11T20:08:49Z INFO Logging to /tmp/logs/update_2026-12-11T20-08-49Z.log.
+2026-12-11T20:08:49Z INFO Update valid-nwb-file-to-byte-weighted-structure (base directory /tmp).
+2026-12-11T20:12:50Z INFO Wrote 232446 records to /tmp/derivatives/valid_nwb_file_to_byte_weighted_structure.zarr in 4.0 min (peak memory 1007 MiB).
